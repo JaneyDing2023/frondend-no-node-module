@@ -1,0 +1,16 @@
+export type BillSearchParamKeys =
+  | "amountMax"
+  | "amountMin"
+  | "billType"
+  | "dueDateMax"
+  | "dueDateMin"
+  | "id1"
+  | "id2"
+  | "id3"
+  | "id4"
+  | "includePaidBills"
+  | "lastName"
+  | "page"
+  | "pageSize"
+  | "searchTerm"
+  | "searchType";

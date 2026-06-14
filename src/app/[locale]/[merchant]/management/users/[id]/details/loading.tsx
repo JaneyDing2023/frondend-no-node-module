@@ -1,0 +1,18 @@
+"use client";
+
+import PageHeaderLoading from "@/components/Common/PageHeaderLoading";
+import UserDetailsLoading from "@/components/Management/User/detail/UserDetailLoading";
+import { VegaBox, VegaFlex } from "@globalpayments/vega-react";
+
+export default function UserLoadingPage() {
+  return (
+    <>
+      <VegaBox margin={{ bottom: "size-12" }}>
+        <PageHeaderLoading />
+      </VegaBox>
+      <VegaFlex direction="col" gap="size-20">
+        <UserDetailsLoading />
+      </VegaFlex>
+    </>
+  );
+}

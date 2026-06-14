@@ -1,0 +1,17 @@
+export type TransactionSearchParamKeys =
+  | "amountMax"
+  | "amountMin"
+  | "billTypeName"
+  | "id1"
+  | "id2"
+  | "id3"
+  | "id4"
+  | "maskedAccountNumber"
+  | "nextPageToken"
+  | "pageSize"
+  | "payorLastName"
+  | "previousPageToken"
+  | "searchTerm"
+  | "searchType"
+  | "transactionDate"
+  | "transactionId";

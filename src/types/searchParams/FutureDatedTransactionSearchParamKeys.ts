@@ -1,0 +1,16 @@
+export type FutureDatedTransactionSearchParamKeys =
+  | "accountNumber"
+  | "amountMax"
+  | "amountMin"
+  | "billTypeName"
+  | "id1"
+  | "id2"
+  | "id3"
+  | "id4"
+  | "page"
+  | "pageSize"
+  | "payorLastName"
+  | "searchTerm"
+  | "searchType"
+  | "transactionDate"
+  | "id";
